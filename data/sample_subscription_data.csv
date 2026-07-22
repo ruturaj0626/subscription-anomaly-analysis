@@ -1,0 +1,7 @@
+subscription_id,status,created_date,cancelled_date,cart_value,frequency,failed_billing_attempts
+10000000001,ACTIVE,2022-04-03,,71.10,Every 30 days,5
+10000000002,PAUSED,2022-04-17,,87.92,Every 30 days,5
+10000000003,CANCELLED,2022-07-02,2024-05-29,79.92,Every 90 days,7
+10000000004,ACTIVE,2024-11-01,,99.90,Every 30 days,4
+10000000005,ACTIVE,2024-11-27,,79.90,Every 60 days,4
+10000000006,ACTIVE,2025-01-15,,49.95,Every 30 days,1

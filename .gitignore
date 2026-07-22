@@ -1,0 +1,9 @@
+data/*.csv
+!data/sample_subscription_data.csv
+*.ipynb
+
+# Ignore Python cache & environments
+__pycache__/
+*.pyc
+.venv/
+.env
